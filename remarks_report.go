@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/cmp"
+	"github.com/madnikulin50/pnp-stroykontrol/cmp"
 )
 
 // remarkFilter selects the remarks of the registry the way the workbench filters do, so that an

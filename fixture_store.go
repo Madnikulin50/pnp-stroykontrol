@@ -11,7 +11,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/cmp"
+	"github.com/madnikulin50/pnp-stroykontrol/cmp"
 )
 
 // FixtureStore serves the comparison viewer's data from a local directory

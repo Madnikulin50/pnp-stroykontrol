@@ -13,8 +13,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/cmp"
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/idcheck"
+	"github.com/madnikulin50/pnp-stroykontrol/cmp"
+	"github.com/madnikulin50/pnp-stroykontrol/idcheck"
 )
 
 // Ассистент при любом просмотре документа: вопросы по листу, который открыт на экране. Источник

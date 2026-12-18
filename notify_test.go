@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/cmp"
+	"github.com/madnikulin50/pnp-stroykontrol/cmp"
 )
 
 // a minimal SMTP server: accepts one letter and hands its envelope and data back

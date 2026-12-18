@@ -9,7 +9,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/idcheck"
+	"github.com/madnikulin50/pnp-stroykontrol/idcheck"
 )
 
 // Комплект документов объекта: ПД или РД одной версии. Документы (cmp_documents)

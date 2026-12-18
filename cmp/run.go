@@ -11,7 +11,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/idcheck"
+	"github.com/madnikulin50/pnp-stroykontrol/idcheck"
 )
 
 // Backend is the slice of the Compose API the runner needs; the agent's

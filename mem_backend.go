@@ -6,8 +6,8 @@ import (
 	"strconv"
 	"sync"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/cmp"
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/idcheck"
+	"github.com/madnikulin50/pnp-stroykontrol/cmp"
+	"github.com/madnikulin50/pnp-stroykontrol/idcheck"
 )
 
 // memBackend is a small in-memory Backend: the tasks (and their history) of the --fixtures mode live in it, so that

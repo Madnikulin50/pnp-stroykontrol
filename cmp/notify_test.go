@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/idcheck"
+	"github.com/madnikulin50/pnp-stroykontrol/idcheck"
 )
 
 var notifyNow = time.Date(2026, 10, 23, 9, 0, 0, 0, time.UTC)

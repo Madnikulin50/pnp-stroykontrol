@@ -7,7 +7,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/idcheck"
+	"github.com/madnikulin50/pnp-stroykontrol/idcheck"
 )
 
 // Обосновывающие материалы замечания (ТЗ 3.4.9, 3.4.11): файлы, приложенные к замечанию (поле

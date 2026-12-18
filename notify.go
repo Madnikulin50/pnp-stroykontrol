@@ -13,7 +13,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/cmp"
+	"github.com/madnikulin50/pnp-stroykontrol/cmp"
 )
 
 // Уведомления (ТЗ 3.7.5): агент периодически проходит по объектам, находит новые события (назначение,

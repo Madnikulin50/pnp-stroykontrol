@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/idcheck"
+	"github.com/madnikulin50/pnp-stroykontrol/idcheck"
 )
 
 func aiPages() []PassageDoc {

@@ -10,8 +10,8 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/cmp"
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/idcheck"
+	"github.com/madnikulin50/pnp-stroykontrol/cmp"
+	"github.com/madnikulin50/pnp-stroykontrol/idcheck"
 )
 
 // composeBackend adapts ComposeClient to idcheck.Backend (module handles →

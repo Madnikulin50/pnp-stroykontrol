@@ -7,7 +7,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/idcheck"
+	"github.com/madnikulin50/pnp-stroykontrol/idcheck"
 )
 
 // Привязка замечания экспертизы к месту в документах (ТЗ 3.5): тома, листы и страницы, на которые

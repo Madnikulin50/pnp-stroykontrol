@@ -7,7 +7,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/idcheck"
+	"github.com/madnikulin50/pnp-stroykontrol/idcheck"
 )
 
 // Идентификация редакции документа (ТЗ 3.1.6, 4.2.5): том определяется по шифру, редакция — по

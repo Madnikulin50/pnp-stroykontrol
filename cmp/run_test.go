@@ -13,7 +13,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/idcheck"
+	"github.com/madnikulin50/pnp-stroykontrol/idcheck"
 )
 
 // fakeBackend is an in-memory Compose: records per module, attachments are

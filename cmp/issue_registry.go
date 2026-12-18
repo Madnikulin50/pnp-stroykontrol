@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/idcheck"
+	"github.com/madnikulin50/pnp-stroykontrol/idcheck"
 )
 
 // OriginComparison marks a remark made from a ПД/РД comparison (as opposed to one

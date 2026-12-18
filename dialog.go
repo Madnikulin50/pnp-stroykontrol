@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/cmp"
+	"github.com/madnikulin50/pnp-stroykontrol/cmp"
 )
 
 func atoiSafe(s string) int { n, _ := strconv.Atoi(strings.TrimSpace(s)); return n }

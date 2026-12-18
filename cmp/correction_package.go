@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/idcheck"
+	"github.com/madnikulin50/pnp-stroykontrol/idcheck"
 )
 
 // Пакет исправления (ТЗ 3.4.11, 3.6.7): исправленная редакция, которую загрузили в новую итерацию

@@ -8,7 +8,7 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/idcheck"
+	"github.com/madnikulin50/pnp-stroykontrol/idcheck"
 )
 
 // Автоматическая ведомость томов: агент предлагает состав комплекта, а человек принимает или

@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/idcheck"
+	"github.com/madnikulin50/pnp-stroykontrol/idcheck"
 )
 
 // ModSnapshots keeps one StatusSnapshot per object and day: the dynamics of the corrections

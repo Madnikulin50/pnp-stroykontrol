@@ -14,7 +14,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/cmp"
+	"github.com/madnikulin50/pnp-stroykontrol/cmp"
 	"github.com/xuri/excelize/v2"
 )
 

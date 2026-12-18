@@ -12,8 +12,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/cmp"
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/idcheck"
+	"github.com/madnikulin50/pnp-stroykontrol/cmp"
+	"github.com/madnikulin50/pnp-stroykontrol/idcheck"
 )
 
 // ComposeClient talks to the Lowcode/Corteza Compose REST API on the agent's

@@ -6,7 +6,7 @@ import (
 	"net/url"
 	"time"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/cmp"
+	"github.com/madnikulin50/pnp-stroykontrol/cmp"
 )
 
 // reportFor reads a comparison and arranges its report.

@@ -14,8 +14,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/cmp"
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/idcheck"
+	"github.com/madnikulin50/pnp-stroykontrol/cmp"
+	"github.com/madnikulin50/pnp-stroykontrol/idcheck"
 )
 
 // --- registry of expertise remarks in Compose --------------------------------

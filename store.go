@@ -3,7 +3,7 @@ package main
 import (
 	"strings"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/cmp"
+	"github.com/madnikulin50/pnp-stroykontrol/cmp"
 )
 
 // store abstracts where a comparison record and its files come from.

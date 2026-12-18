@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/cmp"
+	"github.com/madnikulin50/pnp-stroykontrol/cmp"
 )
 
 // --- list of remarks made from a comparison ------------------------------------

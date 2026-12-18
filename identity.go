@@ -10,7 +10,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/cmp"
+	"github.com/madnikulin50/pnp-stroykontrol/cmp"
 )
 
 // Кто вызвал агент (ТЗ 3.8). Интерфейс агента открыт IFrame-блоком страницы платформы (через шлюз

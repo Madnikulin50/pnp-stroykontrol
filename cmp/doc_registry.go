@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/idcheck"
+	"github.com/madnikulin50/pnp-stroykontrol/idcheck"
 )
 
 // Учёт документов объекта (ТЗ 2.2.4, 3.1.2, 3.1.4, 3.1.7): раздел документа, сооружения и участки

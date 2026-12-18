@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/idcheck"
+	"github.com/madnikulin50/pnp-stroykontrol/idcheck"
 )
 
 func finding(id, sev, status, desc, docRef, pr, docTgt, pt string) FindingIn {

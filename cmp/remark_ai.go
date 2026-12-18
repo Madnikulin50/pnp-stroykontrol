@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/idcheck"
+	"github.com/madnikulin50/pnp-stroykontrol/idcheck"
 )
 
 // ИИ-разбор неоднозначного замечания экспертизы: модель получает замечание, ответ проектировщика и

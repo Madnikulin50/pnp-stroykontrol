@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/idcheck"
+	"github.com/madnikulin50/pnp-stroykontrol/idcheck"
 )
 
 // Задача (ТЗ 3.7.1): отдельная сущность — у замечания их может быть несколько (по требованию, по тому,

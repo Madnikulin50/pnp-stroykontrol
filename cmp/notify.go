@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/madnikulin50/lowcode/agents/stroykontrol/idcheck"
+	"github.com/madnikulin50/pnp-stroykontrol/idcheck"
 )
 
 // Уведомления участников (ТЗ 3.7.5): о назначении исполнителя, о смене статуса замечания, о

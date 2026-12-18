@@ -1,7 +1,7 @@
 AGENT := stroykontrol
 BIN   := stroykontrol-web
 
-include ../Makefile.inc
+include Makefile.inc
 
 .PHONY: all web clean
 
