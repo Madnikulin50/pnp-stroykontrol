@@ -10,7 +10,7 @@ FROM ubuntu:22.04 AS libredwg-stage
 
 RUN apt-get -y update \
  && apt-get -y install --no-install-recommends \
-    ca-certificates curl xz-utils build-essential pkg-config \
+    ca-certificates curl xz-utils build-essential pkg-config python3 \
  && rm -rf /var/lib/apt/lists/*
 RUN curl -fsSL https://github.com/LibreDWG/libredwg/releases/download/0.13.3/libredwg-0.13.3.tar.xz | tar -xJ -C /tmp \
  && cd /tmp/libredwg-0.13.3 \
