@@ -1,0 +1,18 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="stroykontrol (debug)" type="GoApplicationRunConfiguration" factoryName="Go Application">
+    <module name="pnp-stroykontrol" />
+    <working_directory value="$PROJECT_DIR$" />
+    <parameters value="--listen=:8092 --api=$LOWCODE_API$/compose" />
+    <envs>
+    <env name="LOWCODE_API" value="http://localhost:3333" />
+    <env name="AGENT_SHARED_SECRET" value="" />
+    <env name="TOKEN" value="" />
+    <env name="OLLAMA_URL" value="http://localhost:11434" />
+    <env name="IDCHECK_VISION_MODEL" value="deepseek-v2" />
+    </envs>
+    <kind value="PACKAGE" />
+    <package value="github.com/madnikulin50/pnp-stroykontrol" />
+    <directory value="$PROJECT_DIR$" />
+    <method v="2" />
+  </configuration>
+</component>
